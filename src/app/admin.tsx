@@ -53,25 +53,39 @@ const styles = StyleSheet.create({
     contenedor: {
         flex: 1,
         padding: 20,
-        backgroundColor: '#fff0f5'
+        backgroundColor: '#CDE8E1'
     },
-    titulo:
-    {
-        fontSize: 24,
-        fontWeight: 'bold',
-        color: '#b0476b',
-        marginBottom: 15
+    titulo: {
+        fontSize: 28,
+        fontFamily: 'serif',
+        color: '#222',
+        textAlign: 'center',
+        marginBottom: 20
+    },
+    opcion: {
+        backgroundColor: 'white',
+        borderWidth: 2,
+        borderColor: 'white',
+        borderRadius: 18,
+        padding: 16,
+        marginBottom: 10
+    },
+    activa: {
+        borderColor: '#B8806C',
+        backgroundColor: '#FBEDE7'
     },
     input: {
         backgroundColor: 'white',
-        borderWidth: 1,
-        borderColor: '#e0a8bb',
-        borderRadius: 8,
-        padding: 12,
+        borderRadius: 25,
+        paddingVertical: 14,
+        paddingHorizontal: 20,
         marginBottom: 12
     },
     mensaje: {
         marginTop: 15,
-        textAlign: 'center'
+        marginBottom: 40,
+        textAlign: 'center',
+        color: '#8a5646',
+        fontWeight: 'bold'
     },
 });
